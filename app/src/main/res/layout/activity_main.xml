@@ -17,12 +17,12 @@
             android:id="@+id/tvTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="ТриКа-Строй"
-            android:textSize="34sp"
-            android:textStyle="bold"
-            android:textColor="@android:color/black"
             android:layout_gravity="center"
-            android:layout_marginTop="20dp"/>
+            android:layout_marginTop="70dp"
+            android:text="ТриКа-Строй"
+            android:textColor="@android:color/black"
+            android:textSize="34sp"
+            android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tvWelcome"
@@ -40,10 +40,10 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="16dp"
+            android:layout_marginBottom="20dp"
             android:background="#F5F5F5"
-            android:layout_marginBottom="20dp">
+            android:orientation="vertical"
+            android:padding="16dp">
 
             <TextView
                 android:id="@+id/tvObjectsCount"
@@ -51,25 +51,25 @@
                 android:layout_height="wrap_content"
                 android:text="Мои объекты: 0"
                 android:textSize="16sp"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/tvRequestsCount"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
                 android:text="Мои заявки: 0"
                 android:textSize="16sp"
-                android:textStyle="bold"
-                android:layout_marginTop="8dp"/>
+                android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/tvMaterialsCount"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
                 android:text="Материалов в системе: 0"
                 android:textSize="16sp"
-                android:textStyle="bold"
-                android:layout_marginTop="8dp"/>
+                android:textStyle="bold" />
 
         </LinearLayout>
 
@@ -77,12 +77,12 @@
             android:id="@+id/btnProfile"
             android:layout_width="match_parent"
             android:layout_height="55dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/blue_main"
             android:text="Профиль"
             android:textAllCaps="false"
             android:textColor="@android:color/white"
-            android:textStyle="bold"
-            android:backgroundTint="@color/blue_main"
-            android:layout_marginBottom="16dp"/>
+            android:textStyle="bold" />
 
         <Button
             android:id="@+id/btnObjects"
@@ -110,12 +110,12 @@
             android:id="@+id/btnRequests"
             android:layout_width="match_parent"
             android:layout_height="55dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/blue_main"
             android:text="Заявки"
             android:textAllCaps="false"
             android:textColor="@android:color/white"
-            android:textStyle="bold"
-            android:backgroundTint="@color/blue_main"
-            android:layout_marginBottom="16dp"/>
+            android:textStyle="bold" />
 
         <Button
             android:id="@+id/btnAssign"
@@ -134,12 +134,12 @@
             android:id="@+id/tvLogout"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="12dp"
             android:text="Выйти из аккаунта"
             android:textColor="@color/gray_text"
             android:textSize="15sp"
-            android:textStyle="bold"
-            android:layout_gravity="center"
-            android:layout_marginTop="12dp"/>
+            android:textStyle="bold" />
 
     </LinearLayout>
 
